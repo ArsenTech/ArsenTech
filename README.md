@@ -61,11 +61,11 @@
 ### :tv: Latest YouTube Videos
 
 <!-- YOUTUBE:START -->
-- [I Replaced My Failing HDD with an SSD. Here&#39;s What Happened!](https://www.youtube.com/watch?v=aQX5yUd0NDE)
+- [I Shredded Windows 11 in a VM | Extreme Windows Experiment](https://www.youtube.com/watch?v=37YLkSXHBV0)
+- [My Laptop&#39;s HDD Started Beeping... So I Replaced It with an SSD!](https://www.youtube.com/watch?v=aQX5yUd0NDE)
 - [Windows 8.1 Defender VS The WannaCry Ransomware | Antivirus Test](https://www.youtube.com/watch?v=qwDsMiVvPjQ)
 - [I Just Shred The Windows 8.1 VM! | Advanced Windows Test](https://www.youtube.com/watch?v=TmcxlB9eOZA)
 - [MBRFilter VS Sulfoxide.exe | Advanced Malware Test &lpar;GDI Payload&rpar;](https://www.youtube.com/watch?v=n5vTGMjQHv0)
-- [I Turned Windows 10 Into The Morse Code | Advanced Windows Test](https://www.youtube.com/watch?v=BYQwoGRnm_M)
 <!-- YOUTUBE:END -->
 
 ➡️ [More Videos][yt-arsentech-url]
