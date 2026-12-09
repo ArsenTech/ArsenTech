@@ -56,6 +56,9 @@ export const metadata: Metadata = {
     title: "ArsenTech's Official Website",
     description: "Your go-to hub for tech tutorials, antivirus comparisons, and in-depth guides for programmers, tech enthusiasts, and more tech related curious minds.",
   },
+  verification: {
+    google: "fO_3worN0840UBpRpX9H9HVtu-U2Z3y5LFJT5qzXpUE" 
+  }
 };
 
 export const viewport: Viewport = {
