@@ -61,7 +61,7 @@
 ### :tv: Latest YouTube Videos
 
 <!-- YOUTUBE:START -->
-- [Make Your OpenSUSE Terminal Look Modern &amp; Stylish!](https://www.youtube.com/watch?v=Z0DltFMbsAk)
+- [How to Customize Your openSUSE Terminal &lpar;Fish + Oh My Posh&rpar;](https://www.youtube.com/watch?v=Z0DltFMbsAk)
 - [I Shredded Windows 11 in a VM | Extreme Windows Experiment](https://www.youtube.com/watch?v=37YLkSXHBV0)
 - [My Laptop&#39;s HDD Started Beeping... So I Replaced It with an SSD!](https://www.youtube.com/watch?v=aQX5yUd0NDE)
 - [Windows 8.1 Defender VS The WannaCry Ransomware | Antivirus Test](https://www.youtube.com/watch?v=qwDsMiVvPjQ)
