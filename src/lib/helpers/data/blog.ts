@@ -38,7 +38,11 @@ export const getAllPosts = cache(async(): Promise<IBlogPostBase[]> => {
                return rest
           })
      );
-     return posts.filter((post): post is IBlogPostBase=> post !== null && post.published).sort((a, b) => b.date.getTime() - a.date.getTime());
+     return posts.filter((post): post is IBlogPostBase=> post !== null && post.published).sort((a, b) => {
+          const aDate = new Date(a.editDate ?? a.date);
+          const bDate = new Date(b.editDate ?? b.date);
+          return bDate.getTime() - aDate.getTime()
+     });
 })
 
 export const getPostBySlug = cache(async(slug: string): Promise<IBlogPostFull | null> => {
