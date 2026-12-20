@@ -89,9 +89,9 @@
 ### :zap: Recent Github Activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#29](https://github.com/ArsenTech/clamav-gui/issues/29#issuecomment-7014157676) in [ArsenTech/clamav-gui](https://github.com/ArsenTech/clamav-gui)
-2. 🎉 Merged PR [#1](https://github.com/ArsenTech/ArsenTech/pull/1) in [ArsenTech/ArsenTech](https://github.com/ArsenTech/ArsenTech)
-3. 💪 Opened PR [#1](https://github.com/ArsenTech/ArsenTech/pull/1) in [ArsenTech/ArsenTech](https://github.com/ArsenTech/ArsenTech)
+1. 💪 Opened PR [#537](https://github.com/keepandroidopen/keepandroidopen.github.io/pull/537) in [keepandroidopen/keepandroidopen.github.io](https://github.com/keepandroidopen/keepandroidopen.github.io)
+2. 🔒 Closed issue [#29](https://github.com/ArsenTech/clamav-gui/issues/29) in [ArsenTech/clamav-gui](https://github.com/ArsenTech/clamav-gui)
+3. 🗣 Commented on [#30](https://github.com/ArsenTech/clamav-gui/pull/30#issuecomment-7676873895) in [ArsenTech/clamav-gui](https://github.com/ArsenTech/clamav-gui)
 <!--END_SECTION:activity-->
 
 ---
