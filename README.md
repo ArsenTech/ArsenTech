@@ -61,11 +61,11 @@
 ### :tv: Latest YouTube Videos
 
 <!-- YOUTUBE:START -->
+- [What Happens If You Change the Year on Windows 8.1? | Christmas Special](https://www.youtube.com/watch?v=e2Wct0ht_fM)
 - [How to Create a Bootable USB on Linux](https://www.youtube.com/watch?v=XKD9oZg4VUs)
 - [How to Customize Your openSUSE Terminal &lpar;Fish + Oh My Posh&rpar;](https://www.youtube.com/watch?v=Z0DltFMbsAk)
 - [I Shredded Windows 11 in a VM | Extreme Windows Experiment](https://www.youtube.com/watch?v=37YLkSXHBV0)
 - [My Laptop&#39;s HDD Started Beeping... So I Replaced It with an SSD!](https://www.youtube.com/watch?v=aQX5yUd0NDE)
-- [Windows 8.1 Defender VS The WannaCry Ransomware | Antivirus Test](https://www.youtube.com/watch?v=qwDsMiVvPjQ)
 <!-- YOUTUBE:END -->
 
 ➡️ [More Videos][yt-arsentech-url]
