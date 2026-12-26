@@ -50,12 +50,55 @@
 [![PostgreSQL][postgresql-shield]][postgresql-url]
 [![GitHub Actions][gh-actions-shield]][gh-actions-url]
 
+[git-shield]: https://img.shields.io/badge/GIT-222222?style=for-the-badge&logo=git&logoColor=E44C30
+[git-url]: https://git-scm.com/
+[shadcn-shield]: https://img.shields.io/badge/shadcn%2Fui-222222?style=for-the-badge&logo=shadcnui&logoColor=white
+[shadcn-url]: https://ui.shadcn.com/
+[html-shield]: https://img.shields.io/badge/HTML5-222222?style=for-the-badge&logo=html5&logoColor=E34F26
+[html-url]: https://developer.mozilla.org/en-US/docs/Web/HTML
+[css-shield]: https://img.shields.io/badge/CSS3-222222?style=for-the-badge&logo=css3&logoColor=1572B6
+[css-url]: https://developer.mozilla.org/en-US/docs/Web/CSS
+[js-shield]: https://img.shields.io/badge/JavaScript-222222?style=for-the-badge&logo=javascript&logoColor=F7DF1E
+[js-url]: https://developer.mozilla.org/en-US/docs/Web/JavaScript
+[nodejs-shield]: https://img.shields.io/badge/Node%20js-222222?style=for-the-badge&logo=nodedotjs&logoColor=339933
+[nodejs-url]: https://nodejs.org/
+[react-shield]: https://img.shields.io/badge/React-222222?style=for-the-badge&logo=react&logoColor=61DAFB
+[react-url]: https://react.dev/
+[tailwind-shield]: https://img.shields.io/badge/Tailwind_CSS-222222?style=for-the-badge&logo=tailwind-css&logoColor=38B2AC
+[tailwind-url]: https://tailwindcss.com/
+[ts-shield]: https://img.shields.io/badge/TypeScript-222222?style=for-the-badge&logo=typescript&logoColor=007ACC
+[ts-url]: https://www.typescriptlang.org/
+[nextjs-shield]: https://img.shields.io/badge/next%20js-222222?style=for-the-badge&logo=nextdotjs&logoColor=white
+[nextjs-url]: https://nextjs.org/
+[mongodb-shield]: https://img.shields.io/badge/MongoDB-222222?style=for-the-badge&logo=mongodb&logoColor=4EA94B
+[mongodb-url]: https://www.mongodb.com/
+[socket-io-shield]: https://img.shields.io/badge/Socket.io-222222?style=for-the-badge&logo=socket.io&badgeColor=010101
+[socket-io-url]: https://socket.io/
+[tauri-shield]: https://img.shields.io/badge/Tauri-222222?style=for-the-badge&logo=Tauri&logoColor=FFC131
+[tauri-url]: https://v2.tauri.app/
+[postgresql-shield]: https://img.shields.io/badge/PostgreSQL-222222?style=for-the-badge&logo=postgresql&logoColor=316192
+[postgresql-url]: https://www.postgresql.org/
+[gh-actions-shield]: https://img.shields.io/badge/github%20actions-222222.svg?style=for-the-badge&logo=githubactions&logoColor=%232671E5
+[gh-actions-url]: https://github.com/features/actions
+
 #### Secondary Skills
 [![Sass][sass-shield]][sass-url]
 [![Angular][angular-shield]][angular-url]
 [![C#][csharp-shield]][csharp-url]
 [![MySQL][mysql-shield]][mysql-url]
 [![PHP][php-shield]][php-url]
+
+[sass-shield]: https://img.shields.io/badge/Sass-222222?style=for-the-badge&logo=sass&logoColor=CC6699
+[sass-url]: https://sass-lang.com/
+[angular-shield]: https://img.shields.io/badge/Angular-222222?style=for-the-badge&logo=angular&logoColor=DD0031
+[angular-url]: https://angular.io/
+[csharp-shield]: https://img.shields.io/badge/c%23-%23222222.svg?style=for-the-badge&logo=csharp&logoColor=white
+[csharp-url]: https://www.w3schools.com/cs/
+[mysql-shield]: https://img.shields.io/badge/mysql-222222.svg?style=for-the-badge&logo=mysql&logoColor=4479A1
+[mysql-url]: https://www.mysql.com/
+[php-shield]: https://img.shields.io/badge/php-222222.svg?style=for-the-badge&logo=php&logoColor=b0b3d6
+[php-url]: https://www.php.net/
+
 ---
 
 ### :tv: Latest YouTube Videos
@@ -83,6 +126,8 @@
 <!-- BLOG-POSTS:END -->
 
 ➡️ [More Posts][blog-url]
+
+[blog-url]: https://arsentech-yt.vercel.app/blog
 
 ---
 
@@ -162,12 +207,9 @@
   <img alt="github-snake" src="https://raw.githubusercontent.com/ArsenTech/ArsenTech/output/github-contribution-grid-snake.svg" />
 </picture>
 
----
+<!-- ---
 
-
-<p align="center"><img src="https://profile-counter.deno.dev/ArsenTech/count.svg" alt="ArsenTech Visitor Count" /></p>
-
-[blog-url]: https://arsentech-yt.vercel.app/blog
+<p align="center"><img src="https://profile-counter.deno.dev/ArsenTech/count.svg" alt="ArsenTech Visitor Count" /></p> -->
 
 <!-- YouTube Channel Links -->
 [yt-arsentech-shield]: https://img.shields.io/badge/ArsenTech%20-222222.svg?&style=for-the-badge&logo=YouTube&logoColor=%23FF0000
@@ -192,47 +234,3 @@
 [scratch-url]: https://scratch.mit.edu/users/ArsenTech/
 [gists-url]: https://gist.github.com/ArsenTech
 [repos-url]: https://github.com/ArsenTech?tab=repositories
-
-<!-- Main Skills Link -->
-[git-shield]: https://img.shields.io/badge/GIT-222222?style=for-the-badge&logo=git&logoColor=E44C30
-[git-url]: https://git-scm.com/
-[shadcn-shield]: https://img.shields.io/badge/shadcn%2Fui-222222?style=for-the-badge&logo=shadcnui&logoColor=white
-[shadcn-url]: https://ui.shadcn.com/
-[html-shield]: https://img.shields.io/badge/HTML5-222222?style=for-the-badge&logo=html5&logoColor=E34F26
-[html-url]: https://developer.mozilla.org/en-US/docs/Web/HTML
-[css-shield]: https://img.shields.io/badge/CSS3-222222?style=for-the-badge&logo=css3&logoColor=1572B6
-[css-url]: https://developer.mozilla.org/en-US/docs/Web/CSS
-[js-shield]: https://img.shields.io/badge/JavaScript-222222?style=for-the-badge&logo=javascript&logoColor=F7DF1E
-[js-url]: https://developer.mozilla.org/en-US/docs/Web/JavaScript
-[nodejs-shield]: https://img.shields.io/badge/Node%20js-222222?style=for-the-badge&logo=nodedotjs&logoColor=339933
-[nodejs-url]: https://nodejs.org/
-[react-shield]: https://img.shields.io/badge/React-222222?style=for-the-badge&logo=react&logoColor=61DAFB
-[react-url]: https://react.dev/
-[tailwind-shield]: https://img.shields.io/badge/Tailwind_CSS-222222?style=for-the-badge&logo=tailwind-css&logoColor=38B2AC
-[tailwind-url]: https://tailwindcss.com/
-[ts-shield]: https://img.shields.io/badge/TypeScript-222222?style=for-the-badge&logo=typescript&logoColor=007ACC
-[ts-url]: https://www.typescriptlang.org/
-[nextjs-shield]: https://img.shields.io/badge/next%20js-222222?style=for-the-badge&logo=nextdotjs&logoColor=white
-[nextjs-url]: https://nextjs.org/
-[mongodb-shield]: https://img.shields.io/badge/MongoDB-222222?style=for-the-badge&logo=mongodb&logoColor=4EA94B
-[mongodb-url]: https://www.mongodb.com/
-[socket-io-shield]: https://img.shields.io/badge/Socket.io-222222?style=for-the-badge&logo=socket.io&badgeColor=010101
-[socket-io-url]: https://socket.io/
-[tauri-shield]: https://img.shields.io/badge/Tauri-222222?style=for-the-badge&logo=Tauri&logoColor=FFC131
-[tauri-url]: https://v2.tauri.app/
-[postgresql-shield]: https://img.shields.io/badge/PostgreSQL-222222?style=for-the-badge&logo=postgresql&logoColor=316192
-[postgresql-url]: https://www.postgresql.org/
-[gh-actions-shield]: https://img.shields.io/badge/github%20actions-222222.svg?style=for-the-badge&logo=githubactions&logoColor=%232671E5
-[gh-actions-url]: https://github.com/features/actions
-
-<!-- Secondary skills link -->
-[sass-shield]: https://img.shields.io/badge/Sass-222222?style=for-the-badge&logo=sass&logoColor=CC6699
-[sass-url]: https://sass-lang.com/
-[angular-shield]: https://img.shields.io/badge/Angular-222222?style=for-the-badge&logo=angular&logoColor=DD0031
-[angular-url]: https://angular.io/
-[csharp-shield]: https://img.shields.io/badge/c%23-%23222222.svg?style=for-the-badge&logo=csharp&logoColor=white
-[csharp-url]: https://www.w3schools.com/cs/
-[mysql-shield]: https://img.shields.io/badge/mysql-222222.svg?style=for-the-badge&logo=mysql&logoColor=4479A1
-[mysql-url]: https://www.mysql.com/
-[php-shield]: https://img.shields.io/badge/php-222222.svg?style=for-the-badge&logo=php&logoColor=b0b3d6
-[php-url]: https://www.php.net/
