@@ -134,9 +134,9 @@
 ### :zap: Recent Github Activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#537](https://github.com/keepandroidopen/keepandroidopen.github.io/pull/537) in [keepandroidopen/keepandroidopen.github.io](https://github.com/keepandroidopen/keepandroidopen.github.io)
-2. 🔒 Closed issue [#29](https://github.com/ArsenTech/clamav-gui/issues/29) in [ArsenTech/clamav-gui](https://github.com/ArsenTech/clamav-gui)
-3. 🗣 Commented on [#30](https://github.com/ArsenTech/clamav-gui/pull/30#issuecomment-7676873895) in [ArsenTech/clamav-gui](https://github.com/ArsenTech/clamav-gui)
+1. 🚀 Published release [I18N Translator v1.0.1](https://github.com/ArsenTech/i18n-translator/releases/tag/v1.0.1) in [ArsenTech/i18n-translator](https://github.com/ArsenTech/i18n-translator)
+2. 🗣 Commented on [#28](https://github.com/ArsenTech/clamav-gui/issues/28#issuecomment-8089687639) in [ArsenTech/clamav-gui](https://github.com/ArsenTech/clamav-gui)
+3. 🗣 Commented on [#20](https://github.com/ArsenTech/clamav-gui/issues/20#issuecomment-8089603770) in [ArsenTech/clamav-gui](https://github.com/ArsenTech/clamav-gui)
 <!--END_SECTION:activity-->
 
 ---
