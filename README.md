@@ -104,7 +104,7 @@
 ### :tv: Latest YouTube Videos
 
 <!-- YOUTUBE:START -->
-- [What Happens If You Change the Year on Windows 8.1? | Christmas Special](https://www.youtube.com/watch?v=e2Wct0ht_fM)
+- [I Tested Extreme Years on Windows 8.1... Here&#39;s What Happened!](https://www.youtube.com/watch?v=e2Wct0ht_fM)
 - [How to Create a Bootable USB on Linux](https://www.youtube.com/watch?v=XKD9oZg4VUs)
 - [How to Customize Your openSUSE Terminal &lpar;Fish + Oh My Posh&rpar;](https://www.youtube.com/watch?v=Z0DltFMbsAk)
 - [I Shredded Windows 11 in a VM | Extreme Windows Experiment](https://www.youtube.com/watch?v=37YLkSXHBV0)
